@@ -1,4 +1,23 @@
 google.com, pub-6230873896362679, DIRECT, f08c47fec0942fa0
+freewheel.tv, 741650, RESELLER
+odeeo.io, 118848844, RESELLER, 36cfd73091d5c3fc
+playwire.com, 1018531, RESELLER
+sharethrough.com, UvcAx8IL, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 3713, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 5294, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 4568, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, SniqCOMC, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 5828, RESELLER, d53b998a7bd4ecd2
+smartadserver.com, 4525, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4610, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 5828, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4578, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4625, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 5294, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4456, RESELLER
+smartadserver.com, 3964, RESELLER
+thebrave.io, 1234634, RESELLER, c25b2154543746ac
+vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
 my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 prado.co, 14260, RESELLER
 smartclip.net, 14679, RESELLER
@@ -143,23 +162,4 @@ triplelift.com, 14716, RESELLER, 6c33edb13117fd86
 triplelift.com, 14709, RESELLER, 6c33edb13117fd86
 triplelift.com, 8614, RESELLER, 6c33edb13117fd86
 triplelift.com, 14127, RESELLER, 6c33edb13117fd86
-videoheroes.tv, 212499, RESELLER, 064bc410192443d8
-freewheel.tv, 741650, RESELLER
-odeeo.io, 118848844, RESELLER, 36cfd73091d5c3fc
-playwire.com, 1018531, RESELLER
-sharethrough.com, UvcAx8IL, RESELLER, d53b998a7bd4ecd2
-sharethrough.com, 3713, RESELLER, d53b998a7bd4ecd2
-sharethrough.com, 5294, RESELLER, d53b998a7bd4ecd2
-sharethrough.com, 4568, RESELLER, d53b998a7bd4ecd2
-sharethrough.com, SniqCOMC, RESELLER, d53b998a7bd4ecd2
-sharethrough.com, 5828, RESELLER, d53b998a7bd4ecd2
-smartadserver.com, 4525, RESELLER, 060d053dcf45cbf3
-smartadserver.com, 4610, RESELLER, 060d053dcf45cbf3
-smartadserver.com, 5828, RESELLER, 060d053dcf45cbf3
-smartadserver.com, 4578, RESELLER, 060d053dcf45cbf3
-smartadserver.com, 4625, RESELLER, 060d053dcf45cbf3
-smartadserver.com, 5294, RESELLER, 060d053dcf45cbf3
-smartadserver.com, 4456, RESELLER
-smartadserver.com, 3964, RESELLER
-thebrave.io, 1234634, RESELLER, c25b2154543746ac
-vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
+videoheroes.tv, 212499, RESELLER, 064bc410192443d8R, b6ada874b4d7d0b2
